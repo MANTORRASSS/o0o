@@ -1,0 +1,13 @@
+.logo {
+    width: 380px; /* Adjust size as needed */
+    height: auto; /* Maintain aspect ratio */
+    display: block; /* Center the logo */
+    margin: 0 auto; /* Center horizontally */
+    padding: 10px; /* Add some spacing */
+}.header-message {
+    font-family: 'Cutive Mono', monospace;
+    font-size: 18px; /* Adjust size as needed */
+    text-align: center; /* Center the text */
+    margin: 10px 0; /* Add spacing above/below */
+    color: #333; /* Text color */
+}
